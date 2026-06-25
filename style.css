@@ -1,0 +1,102 @@
+/* Pengaturan Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Wadah Utama Berbentuk Kotak Persegi (Konten Facebook) */
+.banner-container {
+    position: relative;
+    width: 100%;
+    max-width: 600px; /* Batas lebar maksimal biar proporsional kotak */
+    aspect-ratio: 1 / 1; /* Memastikan bentuknya selalu persegi sempurna */
+    background-image: url('images.jpg'); /* Gambar pohon besar */
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Efek Overlay Gelap Semitransparan */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.35); /* Menambah kontras agar tulisan putih terlihat jelas */
+    z-index: 1;
+}
+
+/* Pembungkus Konten Teks */
+.content {
+    position: relative;
+    z-index: 2; /* Berada di atas overlay */
+    color: #ffffff;
+    padding: 50px;
+    width: 100%;
+}
+
+/* Tulisan "SELAMAT DATANG" */
+.title-main {
+    font-size: 38px;
+    font-weight: 300; /* Tipis dan elegan */
+    letter-spacing: 6px; /* Jarak antar huruf lebar sesuai gambar */
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+/* Tulisan "pratiwi computer" */
+.title-sub {
+    font-family: 'Georgia', serif; /* Font bergaya klasik/serif */
+    font-size: 32px;
+    font-style: italic; /* Cetak miring sesuai gambar */
+    font-weight: normal;
+    text-transform: Sentence case;
+    margin-bottom: 35px;
+}
+
+/* Tulisan "UNTUK SEGALA USIA" */
+.tagline {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+/* Tombol Aksi Mandiri (CTA) */
+.btn-cta {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: 2px solid #ffffff;
+    padding: 10px 24px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+/* Efek Hover Tombol */
+.btn-cta:hover {
+    background-color: #ffffff;
+    color: #333333;
+}

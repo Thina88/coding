@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sertifikat Komputer</title>
+  <link rel="stylesheet" href="about.html">
+  <style>
+    /* -------------------------------------------------------------
+       1. VARIABEL WARNA & STYLE DASAR 
+    ------------------------------------------------------------- */
+    :root {
+      --primary: #2563eb;       /* Biru Royal */
+      --primary-hover: #1d4ed8;
+      --secondary: #64748b;     /* Abu-abu Slate */
+      --secondary-hover: #475569;
+      --bg-body: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --success: #10b981;       /* Hijau Emerald */
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding-bottom: 60px;
+    }
+
+    /* -------------------------------------------------------------
+       2. HEADER SECTION
+    ------------------------------------------------------------- */
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      margin-bottom: 40px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #bfdbfe;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* -------------------------------------------------------------
+       3. TATA LETAK GRID & KONTEN UTAMA
+    ------------------------------------------------------------- */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    #main-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 30px;
+    }
+
+    /* -------------------------------------------------------------
+       4. KARTU SERTIFIKAT (Certificate Card)
+    ------------------------------------------------------------- */
+    .cert-card {
+      background: var(--bg-card);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+      border: 1px solid #f1f5f9;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    /* Efek Mengambang Saat Disentuh */
+    .cert-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    }
+
+    /* Bagian Gambar */
+    .cert-img-container {
+      width: 100%;
+      height: 220px;
+      background-color: #e2e8f0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cert-img-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* Memastikan gambar proporsional memenuhi kotak */
+    }
+
+    /* Bagian Teks & Detail */
+    .cert-details {
+      padding: 24px;
+    }
+
+    .cert-tags {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Penggunaan Elemen Span untuk Label */
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 20px;
+      text-transform: uppercase;
+    }
+
+    .badge-tech {
+      background-color: #eff6ff;
+      color: var(--primary);
+    }
+
+    .badge-status {
+      background-color: #ecfdf5;
+      color: var(--success);
+    }
+
+    .cert-details h2 {
+      font-size: 1.25rem;
+      color: var(--text-main);
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .cert-issuer {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 15px;
+    }
+
+    /* -------------------------------------------------------------
+       5. SPESIFIKASI TOMBOL (Buttons)
+    ------------------------------------------------------------- */
+    .button-group {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn {
+      flex: 1;
+      padding: 10px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      transition: background-color 0.2s;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .btn-secondary {
+      background-color: #f1f5f9;
+      color: var(--secondary);
+    }
+
+    .btn-secondary:hover {
+      background-color: #e2e8f0;
+      color: var(--secondary-hover);
+    }
+
+    /* -------------------------------------------------------------
+       6. RESPONSIVITAS
+    ------------------------------------------------------------- */
+    @media (max-width: 480px) {
+      header h1 { font-size: 1.8rem; }
+      .cert-img-container { height: 180px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Bagian Header Atas -->
+  <header>
+    <!-- Ganti href="index.html" dengan nama file halaman utama Anda -->
+    <a href="about.html" class="btn-back">
+      <span>←</span> Kembali
+    </a>
+    
+    <h1>Koleksi Sertifikat Komputer</h1>
+    <p>Daftar sertifikasi resmi keahlian IT dan penguasaan perangkat lunak yang telah saya selesaikan.</p>
+  </header>
+
+  <!-- Kontainer Utama -->
+  <div class="container">
+    
+    <!-- Area Konten Utama Menampilkan Grid Sertifikat -->
+    <main id="main-content">
+      
+      <!-- Kartu Sertifikat 1 -->
+      <article class="cert-card">
+        <div class="cert-img-container">
+          <!-- Ganti 'href' atau 'src' di bawah dengan file gambar sertifikat Anda -->
+          <img src="sertifikat.png"Sertifikat Microsoft Office">
+        </div>
+        <div class="cert-details">
+          <div class="cert-tags">
+            <span class="badge badge-tech">Office Suite</span>
+            <span class="badge badge-status">Terverifikasi</span>
+          </div>
+          <h2>Desain Grafis</h2>
+          <p class="cert-issuer">Diterbitkan oleh: <strong>Pratiwi Computer</strong></p>
+          
+          <div class="button-group">
+            <a href="detail-cert1.html" class="btn btn-secondary">Lihat Detail</a>
+            <a href="file-sertifikat1.pdf" class="btn btn-primary" download>Unduh PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Kartu Sertifikat 2 -->
+      <article class="cert-card">
+        <div class="cert-img-container">
+          <img src="sertifikat.png" alt="Sertifikat Desain Grafis">
+        </div>
+        <div class="cert-details">
+          <div class="cert-tags">
+            <span class="badge badge-tech">Desain Grafis</span>
+            <span class="badge badge-status">Terverifikasi</span>
+          </div>
+          <h2>Desain Grafis</h2>
+          <p class="cert-issuer">Diterbitkan oleh: <strong>Pratiwi Computer</strong></p>
+          
+          <div class="button-group">
+            <a href="detail-cert2.html" class="btn btn-secondary">Lihat Detail</a>
+            <a href="file-sertifikat2.pdf" class="btn btn-primary" download>Unduh PDF</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Kartu Sertifikat 3 -->
+      <article class="cert-card">
+        <div class="cert-img-container">
+          <img src="sertifikat.png" alt="Sertifikat Web Desain Pemograman">
+        </div>
+        <div class="cert-details">
+          <div class="cert-tags">
+            <span class="badge badge-tech">Web Pemograman</span>
+            <span class="badge badge-status">Terverifikasi</span>
+          </div>
+          <h2>Sertifikat</h2>
+          <p class="cert-issuer">Diterbitkan oleh: <strong>Pratiwi Computer</strong></p>
+          
+          <div class="button-group">
+            <a href="detail-cert3.html" class="btn btn-secondary">Lihat Detail</a>
+            <a href="file-sertifikat3.pdf" class="btn btn-primary" download>Unduh PDF</a>
+          </div>
+        </div>
+      </article>
+
+    </main>
+    
+  </div>
+
+</body>
+</html>

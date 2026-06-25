@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pusat Unduhan Materi Digital</title>
+  <link rel="stylesheet" href="materi.css">
+</head>
+<body>
+
+  <!-- 1. Bagian Atas dengan Latar Belakang Video Pemutar -->
+  <section class="hero-video">
+    <!-- Menggunakan contoh video publik siap pakai, Anda bisa menggantinya ke file lokal -->
+    <video autoplay loop muted playsinline class="bg-video">
+      <source src="https://www.youtube.com/watch?v=CLr5iN-KV_4" type="video/mp4">
+    </video>
+    
+    <div class="video-overlay">
+      <h1>MATERI PEMBELAJARAN</h1>
+      <p>Akses gratis dan instan ke semua berkas panduan berkualitas tinggi.</p>
+    </div>
+  </section>
+
+  <!-- 2. Pembungkus Konten Utama dan Bagian Samping -->
+  <div class="container">
+    
+    <!-- Area Konten Utama Halaman -->
+    <main id="main-content">
+      
+      <!-- Bab Materi 1 -->
+      <section class="materi-section">
+        <div class="meta-info">
+          <span class="badge">E-Book</span>
+          <span class="file-size">Ukuran: 14.5 MB</span>
+          <span class="file-size">Format: PDF</span>
+        </div>
+        <h2>Panduan Lengkap Pembelajaran</h2>
+        <p>Pelajari peta jalan kurikulum Pembelajaran terbaru mulai dari pengenalan struktur MS. Office dasar, modern pembelajaran Ms. Office.</p>
+        
+        <div class="button-group">
+          <!-- Tombol CTA Utama untuk Unduh -->
+          <a href="materi/LATIHAN.xlsx" class="btn btn-cta">Unduh Berkas Utama</a>
+          <!-- Tombol Sekunder untuk Lihat Alur -->
+          <a href="#" class="btn btn-secondary">Lihat Silabus</a>
+        </div>
+      </section>
+
+      <!-- Bab Materi 2 -->
+      <section class="materi-section">
+        <div class="meta-info">
+          <span class="badge">Tampilan</span>
+          <span class="file-size">Ukuran: 4.2 MB</span>
+          <span class="file-size">Format: ZIP</span>
+        </div>
+        <h2>Kumpulan Pembelajaran</h2>
+        <p>Paket proyek berisi berkas siap pakai untuk dashboard admin Ms.Office. Sudah menerapkan standar Ms. Office</p>     
+        <div class="button-group">
+          <a href="about.html" class="btn btn-primary">Kembali</a>
+          <A href="https://www.youtube.com/watch?v=CLr5iN-KV_4" type="video/mp4" class="btn btn-secondary">Pratinjau Live Demo</A>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Area Samping Halaman -->
+    <aside id="sidebar">
+      
+      <!-- Modul Kategori -->
+      <div class="sidebar-modules">
+        <h3>Kategori Berkas</h3>
+        <ul>
+          <li><a href="#"># Belajar Ms.Office</a></li>
+          <li><a href="#"># Belajar Perkenalan Dasar Ms.Office</a></li>
+          <li><a href="#"># Optimasi Materi</a></li>
+        </ul>
+      </div>
+
+      <!-- Modul Bantuan Teknis -->
+      <div class="sidebar-modules">
+        <h3>Butuh Bantuan?</h3>
+        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 15px;">Jika Anda mengalami kendala saat mengunduh berkas materi, silakan hubungi tim admin.</p>
+        <a href="#" class="btn btn-secondary" style="width: 100%;">Hubungi Layanan Support</a>
+      </div>
+
+    </aside>
+
+  </div>
+
+</body>
+</html>
